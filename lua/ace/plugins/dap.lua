@@ -57,20 +57,20 @@ return {
 			end,
 			desc = "DAP: Clear breakpoints",
 		},
-		{
-			"<leader>du",
-			function()
-				require("dapui").toggle()
-			end,
-			desc = "DAP: Toggle UI",
-		},
-		{
-			"<leader>dl",
-			function()
-				require("dap").run_last()
-			end,
-			desc = "DAP: Run last",
-		},
+		--{
+		--	"<leader>du",
+		--	function()
+		--		require("dapui").toggle()
+		--	end,
+		--	desc = "DAP: Toggle UI",
+		--},
+		--{
+		--	"<leader>dl",
+		--	function()
+		--		require("dap").run_last()
+		--	end,
+		--	desc = "DAP: Run last",
+		--},
 	},
 	config = function()
 		local dap = require("dap")
